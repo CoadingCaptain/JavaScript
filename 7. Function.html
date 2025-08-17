@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function sum() {
+            $n1 = 20;
+            $n2 = 30;
+            $n3 = $n1 + $n2;
+            document.write($n3);
+        }
+        sum();
+
+        // Output : 50
+
+        // Function Parameter
+
+        function pMeter($n1, $n2) {
+            let $n3 = $n1 + $n2;
+            document.write($n3);
+        }
+        pMeter(15, 17);
+
+        // Output : 32
+
+        // Function Return
+
+        function number($n1, $n2) {
+            return $n1 + $n2;
+        }
+        $newValue = number(10, 15);
+        document.write($newValue);
+
+        // Output : 25
+
+    </script>
+</body>
+
+</html>
